@@ -245,7 +245,7 @@ if CBC 입력 크기 > 설정된 최대 버퍼 크기:
 
 LLM은 넓은 코드베이스에서 관련 함수와 검토 지점을 찾는 데 도움이 됐지만, 취약점의 증거는 소스 코드와 반복 가능한 측정 결과여야 한다. 특히 DoS 문제는 단순히 큰 입력을 받는다는 사실보다 설정된 제한이 우회되고 입력 대비 할당량이 실제로 증가한다는 것을 수치로 보여 주는 것이 중요했다.
 
-## 참고 자료
+## 제보 자료
 
 - [GitHub Security Advisory GHSA-fwxx-3x64-3p3m](https://github.com/lestrrat-go/jwx/security/advisories/GHSA-fwxx-3x64-3p3m)
 - [lestrrat-go/jwx 저장소](https://github.com/lestrrat-go/jwx)
